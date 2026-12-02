@@ -46,7 +46,7 @@ export default function App() {
     const titles: Record<PageId, string> = {
       inicio: 'MAPA TERRA | Topografia e Consultoria Ambiental em Palotina',
       empresa: 'Empresa | MAPA TERRA Topografia e Consultoria Ambiental',
-      servicos: 'Serviços | MAPA TERRA Topografia, Cartografia, Geodésia e Consultoria',
+      servicos: 'Serviços | MAPA TERRA Topografia e Consultoria Ambiental',
       conteudos: 'Conteúdos e Guias | MAPA TERRA Palotina',
       contato: 'Contato | MAPA TERRA Topografia e Consultoria Ambiental',
     };

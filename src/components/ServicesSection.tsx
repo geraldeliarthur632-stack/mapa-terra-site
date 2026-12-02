@@ -24,26 +24,12 @@ function ServiceIcon({ id }: { id: ServiceArea['id'] }) {
           <path d="M14.5 4V7.5M14.5 20.5V24" stroke="currentColor" strokeWidth="1.2" />
         </svg>
       );
-    case 'cartografia':
+    case 'plano-altimetrico':
       return (
         <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-          <path
-            d="M3.5 6.5L10.5 4L17.5 6.5L24.5 4V21.5L17.5 24L10.5 21.5L3.5 24V6.5Z"
-            stroke="currentColor"
-            strokeWidth="1.5"
-            strokeLinejoin="round"
-          />
-          <path d="M10.5 4V21.5M17.5 6.5V24" stroke="currentColor" strokeWidth="1.3" />
-          <path d="M6.5 12H8.5M13 14.5H15M20 11H22" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
-        </svg>
-      );
-    case 'geodesia':
-      return (
-        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-          <circle cx="14" cy="14" r="9.5" stroke="currentColor" strokeWidth="1.5" />
-          <ellipse cx="14" cy="14" rx="4.5" ry="9.5" stroke="currentColor" strokeWidth="1.2" />
-          <path d="M4.5 14H23.5" stroke="currentColor" strokeWidth="1.2" />
-          <path d="M14 2V4.5M14 23.5V26M2 14H4.5M23.5 14H26" stroke="currentColor" strokeWidth="1.4" />
+          <rect x="4" y="4.5" width="20" height="19" rx="1.5" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M4 17.5C8.5 14 12.5 16 16 12C19.5 8 21.5 10.5 24 8.5" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
+          <path d="M8.5 4.5V23.5M4 10H24" stroke="currentColor" strokeWidth="1.1" opacity="0.55" />
         </svg>
       );
     case 'consultoria':
@@ -116,6 +102,30 @@ function ServiceIcon({ id }: { id: ServiceArea['id'] }) {
           <path d="M18.5 22.5V20M15 22.5V20.5M9 22.5V20.5" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
         </svg>
       );
+    case 'obras':
+      return (
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <path d="M5 23.5H23" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+          <path d="M7.5 23.5V10.5L14 6L20.5 10.5V23.5" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" />
+          <path d="M11.5 23.5V15.5H16.5V23.5" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" />
+          <path d="M14 6V3.5M11 11.5H17" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
+        </svg>
+      );
+    case 'volumetria':
+      return (
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <path d="M4.5 9.5L14 4.5L23.5 9.5V18.5L14 23.5L4.5 18.5V9.5Z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" />
+          <path d="M4.5 9.5L14 14.5L23.5 9.5M14 14.5V23.5" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" />
+          <path d="M7.5 15.5L11 17.5" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
+        </svg>
+      );
+    case 'loteamentos':
+      return (
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect x="4" y="5" width="20" height="18" rx="1.5" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M4 13.5H24M11 5V13.5M17.5 5V13.5M14 13.5V23" stroke="currentColor" strokeWidth="1.4" />
+        </svg>
+      );
   }
 }
 
@@ -146,7 +156,7 @@ export function ServicesSection({
             O que a MAPA TERRA faz pelo seu projeto
           </h2>
           <p className="mt-4 text-base leading-[1.7] text-[#4B5753]">
-            Serviços técnicos em topografia, cartografia, geodésia, consultoria ambiental, georreferenciamento de imóveis rurais e urbanos, CAR, demarcação de divisas e projetos topográficos, com faixas aproximadas de referência inicial.
+            Serviços técnicos em topografia, trabalho plano e altimétrico, consultoria ambiental, georreferenciamento, CAR, demarcação de divisas e loteamentos, projetos topográficos, acompanhamento de obras civis e volumetria, com faixas aproximadas de referência inicial.
           </p>
         </div>
 
@@ -306,13 +316,13 @@ export function ServicesSection({
             <div className="aspect-[4/3] overflow-hidden rounded-[4px] border border-[#DCE3DF] bg-white">
               <SurveyImage
                 src={ASSETS.cartographyDesk}
-                alt="Plantas topográficas com curvas de nível e instrumentos de desenho cartográfico sobre mesa técnica"
+                alt="Plantas topográficas com curvas de nível e instrumentos técnicos sobre mesa de engenharia"
                 className="h-full w-full object-cover"
-                fallbackLabel="Representação cartográfica e plantas topográficas"
+                fallbackLabel="Plantas topográficas e levantamentos planialtimétricos"
               />
             </div>
             <p className="mt-3.5 text-xs leading-[1.5] text-[#535E59]">
-              Organização e representação cartográfica de informações espaciais para apoio a projetos.
+              Plantas topográficas, curvas de nível e detalhamento técnico para apoio a obras e projetos.
             </p>
           </div>
 

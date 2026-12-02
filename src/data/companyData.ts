@@ -46,13 +46,15 @@ export interface ServiceArea {
   number: string;
   id:
     | 'topografia'
-    | 'cartografia'
-    | 'geodesia'
+    | 'plano-altimetrico'
     | 'consultoria'
     | 'georreferenciamento'
     | 'car'
     | 'demarcacao'
-    | 'projetos';
+    | 'projetos'
+    | 'obras'
+    | 'volumetria'
+    | 'loteamentos';
   title: string;
   description: string;
   detailedText: string;
@@ -82,40 +84,23 @@ export const SERVICE_AREAS: ServiceArea[] = [
   },
   {
     number: '02',
-    id: 'cartografia',
-    title: 'Cartografia',
+    id: 'plano-altimetrico',
+    title: 'Trabalho Plano e Altimétrico',
     description:
-      'Serviços relacionados à organização, representação e interpretação de informações espaciais e territoriais.',
+      'Levantamentos planimétricos e altimétricos para determinação precisa de limites em planta, cotas de nível e desníveis do terreno.',
     detailedText:
-      'Transformamos medições de campo e dados territoriais em representações gráficas e mapas estruturados, facilitando a leitura espacial, a tomada de decisão e a documentação técnica do imóvel.',
-    focusNote: 'Representação gráfica clara e estruturada de dados do território.',
-    approxPrice: 'A partir de R$ 850',
-    priceNote: 'Referência inicial estimada conforme volume de informações e detalhamento.',
+      'Executamos trabalhos planos (planimetria) e altimétricos (altimetria) para mapear com rigor contornos horizontais, curvas de nível, perfis e variações de altitude da área, gerando base segura para projetos e obras.',
+    focusNote: 'Planimetria (medidas e limites) e altimetria (cotas, relevo e desníveis).',
+    approxPrice: 'A partir de R$ 1.300',
+    priceNote: 'Referência inicial estimada conforme extensão da área, relevo e nível de detalhamento.',
     highlights: [
-      'Representação técnica e leitura visual do território',
-      'Organização de camadas e informações espaciais',
-      'Suporte cartográfico para projetos e estudos territoriais',
+      'Medição horizontal precisa de perímetros, edificações e elementos existentes',
+      'Levantamento altimétrico com cotas, curvas de nível e declividades do terreno',
+      'Base planialtimétrica completa para engenharia, arquitetura e terraplenagem',
     ],
   },
   {
     number: '03',
-    id: 'geodesia',
-    title: 'Geodésia',
-    description:
-      'Parte dos serviços técnicos relacionados à determinação e representação precisa de posições e informações sobre o território.',
-    detailedText:
-      'Aplicamos critérios geodésicos para determinar posições com rigor técnico e referenciamento espacial consistente, garantindo confiabilidade aos dados coletados sobre propriedades e empreendimentos.',
-    focusNote: 'Referenciamento espacial de alta precisão para base territorial.',
-    approxPrice: 'A partir de R$ 1.800',
-    priceNote: 'Referência inicial estimada conforme extensão da área e pontos levantados.',
-    highlights: [
-      'Determinação rigorosa de pontos e coordenadas',
-      'Referenciamento consistente com bases territoriais',
-      'Confiabilidade posicional para registros e projetos',
-    ],
-  },
-  {
-    number: '04',
     id: 'consultoria',
     title: 'Consultoria Ambiental',
     description:
@@ -132,7 +117,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
     ],
   },
   {
-    number: '05',
+    number: '04',
     id: 'georreferenciamento',
     title: 'Georreferenciamento de Imóveis Rurais e Urbanos',
     description:
@@ -149,7 +134,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
     ],
   },
   {
-    number: '06',
+    number: '05',
     id: 'car',
     title: 'CAR - Cadastro Ambiental Rural',
     description:
@@ -166,7 +151,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
     ],
   },
   {
-    number: '07',
+    number: '06',
     id: 'demarcacao',
     title: 'Demarcação de Divisas',
     description:
@@ -183,7 +168,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
     ],
   },
   {
-    number: '08',
+    number: '07',
     id: 'projetos',
     title: 'Projetos Topográficos',
     description:
@@ -195,8 +180,59 @@ export const SERVICE_AREAS: ServiceArea[] = [
     priceNote: 'Referência inicial estimada conforme escopo do projeto, área abrangida e detalhamento.',
     highlights: [
       'Plantas planialtimétricas, curvas de nível, seções e perfis longitudinais',
-      'Cálculos de corte e aterro para terraplenagem e implantação',
-      'Base técnica para loteamentos, desmembramentos e projetos de engenharia',
+      'Base técnica para parcelamento do solo, desmembramentos e empreendimentos',
+      'Documentação técnica clara para execução e aprovação de projetos',
+    ],
+  },
+  {
+    number: '08',
+    id: 'obras',
+    title: 'Acompanhamento Topográfico de Obras Civis',
+    description:
+      'Controle geométrico, locação de eixos, níveis e conferência técnica em todas as etapas de execução de obras civis.',
+    detailedText:
+      'Acompanhamos canteiros de obras civis, galpões, edificações e infraestrutura urbana ou rural, garantindo precisão na locação de fundações, pilares, gabaritos, alinhamentos e conferência de cotas durante a execução.',
+    focusNote: 'Locação de eixos, nivelamento e conferência contínua no canteiro de obras.',
+    approxPrice: 'A partir de R$ 1.800',
+    priceNote: 'Referência inicial estimada conforme porte da obra, frequência de visitas e escopo técnico.',
+    highlights: [
+      'Locação de eixos, fundações, pilares e gabaritos de obra',
+      'Controle de nivelamento, prumo e alinhamento durante a execução',
+      'Conferência técnica (as-built) para apoio a engenheiros e construtoras',
+    ],
+  },
+  {
+    number: '09',
+    id: 'volumetria',
+    title: 'Volumetria e Cálculo de Corte e Aterro',
+    description:
+      'Medição topográfica de volumes de terra, jazidas, estoques e cálculos precisos de corte e aterro para terraplenagem.',
+    detailedText:
+      'Realizamos levantamentos antes, durante e após a movimentação de solo para calcular volumes exatos de escavação, aterro, compensação de massa, bota-fora e controle de estoques de materiais com base técnica confiável.',
+    focusNote: 'Quantificação de volumes de terra, terraplenagem e controle de movimentação.',
+    approxPrice: 'A partir de R$ 1.400',
+    priceNote: 'Referência inicial estimada conforme área levantada, complexidade do relevo e número de medições.',
+    highlights: [
+      'Cálculo preciso de volumes de corte, aterro e compensação em terraplenagem',
+      'Medições periódicas para conferência de serviços e medição de empreiteiras',
+      'Cubagem de pilhas, estoques de materiais, reservatórios e escavações',
+    ],
+  },
+  {
+    number: '10',
+    id: 'loteamentos',
+    title: 'Demarcação de Loteamentos',
+    description:
+      'Locação e materialização em campo de quadras, lotes, vias e áreas institucionais conforme projeto urbanístico aprovado.',
+    detailedText:
+      'Executamos a demarcação completa de loteamentos urbanos e rurais, implantando piquetes e marcos nos vértices de cada lote, esquinas, alinhamentos de ruas e áreas públicas para garantir fidelidade total ao projeto aprovado.',
+    focusNote: 'Implantação de quadras, lotes e alinhamentos viários com precisão em campo.',
+    approxPrice: 'A partir de R$ 2.800',
+    priceNote: 'Referência inicial estimada conforme quantidade de lotes, área total e condições do terreno.',
+    highlights: [
+      'Locação precisa de quadras, lotes individuais, esquinas e alinhamento de vias',
+      'Materialização dos vértices em campo com piquetes e marcos de referência',
+      'Conferência de áreas e suporte técnico para entrega e regularização do loteamento',
     ],
   },
 ];
@@ -224,7 +260,7 @@ export const DIFFERENTIALS = [
     number: '04',
     title: 'Atuação integrada entre topografia e consultoria',
     description:
-      'Visão técnica que conecta dados topográficos, cartográficos e geodésicos às demandas ambientais e agropecuárias.',
+      'Visão técnica que conecta dados topográficos, levantamentos planos e altimétricos, acompanhamento de obras e demandas ambientais.',
   },
 ] as const;
 
@@ -273,13 +309,15 @@ export const TARGET_AUDIENCES = [
 
 export const SERVICE_FORM_OPTIONS = [
   'Topografia',
-  'Cartografia',
-  'Geodésia',
+  'Trabalho Plano e Altimétrico',
   'Consultoria Ambiental',
   'Georreferenciamento de Imóveis Rurais e Urbanos',
   'CAR - Cadastro Ambiental Rural',
   'Demarcação de Divisas',
   'Projetos Topográficos',
+  'Acompanhamento Topográfico de Obras Civis',
+  'Volumetria e Cálculo de Corte e Aterro',
+  'Demarcação de Loteamentos',
   'Outro / Análise de demanda',
 ] as const;
 
@@ -319,25 +357,25 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     relatedService: 'Topografia',
   },
   {
-    id: 'topografia-cartografia-geodesia',
-    category: 'Cartografia e Geodésia · Conceitos',
+    id: 'levantamento-plano-e-altimetrico',
+    category: 'Planimetria e Altimetria · Conceitos',
     readTime: '4 min de leitura',
-    title: 'Topografia, Cartografia e Geodésia: como essas áreas se complementam no seu projeto',
+    title: 'Trabalho plano e altimétrico: como medidas horizontais e desníveis orientam seu projeto',
     summary:
-      'Entenda o papel de cada disciplina técnica e por que a integração entre medição de campo, posicionamento e representação espacial gera mais segurança.',
+      'Entenda como a combinação entre planimetria e altimetria oferece base técnica precisa para obras, terraplenagem, loteamentos e cálculo de volumes.',
     image: cartographyDeskImg,
-    imageAlt: 'Plantas topográficas e instrumentos técnicos de cartografia sobre mesa de engenharia',
+    imageAlt: 'Plantas topográficas com curvas de nível e instrumentos técnicos sobre mesa de engenharia',
     paragraphs: [
-      'Embora frequentemente citadas em conjunto, topografia, cartografia e geodésia cumprem papéis complementares na representação do território.',
-      'A geodésia fornece a referência de posição precisa sobre a superfície terrestre; a topografia realiza o levantamento detalhado das características locais do terreno; e a cartografia organiza e traduz esses dados em mapas e plantas compreensíveis.',
-      'Quando essas três frentes atuam de forma integrada, o cliente recebe informações espaciais coerentes, organizadas e prontas para orientar decisões técnicas ou administrativas.',
+      'Para planejar uma construção, movimentação de terra ou parcelamento de área com segurança, não basta conhecer apenas as dimensões laterais do terreno: também é fundamental mapear as variações de altura e declividade.',
+      'O trabalho plano (planimétrico) registra os limites, divisas, edificações e elementos existentes no plano horizontal, enquanto o trabalho altimétrico determina cotas, curvas de nível e desníveis em todo o terreno.',
+      'Com esses dados integrados, engenheiros e construtores conseguem calcular volumes de corte e aterro com precisão, projetar drenagem adequada e acompanhar a obra sem surpresas.',
     ],
     keyTakeaways: [
-      'Integração entre precisão de posicionamento e clareza na representação gráfica',
-      'Dados organizados para fácil leitura por técnicos e proprietários',
-      'Continuidade técnica entre o trabalho de campo e os documentos entregues',
+      'Integração entre medidas horizontais exatas e mapeamento de desníveis',
+      'Base indispensável para cálculo de corte e aterro e projetos topográficos',
+      'Reduz retrabalho em canteiros de obras civis e demarcação de loteamentos',
     ],
-    relatedService: 'Cartografia',
+    relatedService: 'Trabalho Plano e Altimétrico',
   },
   {
     id: 'planejamento-agro-e-ambiental',

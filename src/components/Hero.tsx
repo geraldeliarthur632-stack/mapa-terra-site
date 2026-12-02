@@ -52,7 +52,7 @@ export function Hero({ onOpenSchedule, onOpenServices }: HeroProps) {
           </h1>
 
           <p className="mt-7 max-w-2xl text-base sm:text-lg leading-[1.7] text-[#E6EFED]">
-            Serviços técnicos em topografia, cartografia, geodésia e consultoria voltada às necessidades de propriedades, projetos e atividades do campo.
+            Serviços técnicos em topografia, trabalho plano e altimétrico, acompanhamento de obras civis, volumetria, demarcações e consultoria ambiental para propriedades e projetos.
           </p>
 
           <p className="mt-4 max-w-2xl text-sm sm:text-base leading-[1.65] text-[#C8DCD8]">

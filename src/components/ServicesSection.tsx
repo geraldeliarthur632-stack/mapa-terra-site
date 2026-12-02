@@ -156,7 +156,7 @@ export function ServicesSection({
             O que a MAPA TERRA faz pelo seu projeto
           </h2>
           <p className="mt-4 text-base leading-[1.7] text-[#4B5753]">
-            Serviços técnicos em topografia, trabalho plano e altimétrico, consultoria ambiental, georreferenciamento, CAR, demarcação de divisas e loteamentos, projetos topográficos, acompanhamento de obras civis e volumetria.
+            Serviços técnicos em topografia, projetos planialtimétricos, consultoria ambiental, georreferenciamento, CAR, demarcação de divisas e loteamentos, projetos topográficos, acompanhamento topográficos de obras civis e volumetria.
           </p>
         </div>
 

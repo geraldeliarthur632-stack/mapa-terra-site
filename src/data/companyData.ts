@@ -81,11 +81,11 @@ export const SERVICE_AREAS: ServiceArea[] = [
   {
     number: '02',
     id: 'plano-altimetrico',
-    title: 'Trabalho Plano e Altimétrico',
+    title: 'Projetos Planialtimétricos',
     description:
-      'Levantamentos planimétricos e altimétricos para determinação precisa de limites em planta, cotas de nível e desníveis do terreno.',
+      'Levantamentos e projetos planialtimétricos para determinação precisa de limites em planta, cotas de nível e desníveis do terreno.',
     detailedText:
-      'Executamos trabalhos planos (planimetria) e altimétricos (altimetria) para mapear com rigor contornos horizontais, curvas de nível, perfis e variações de altitude da área, gerando base segura para projetos e obras.',
+      'Elaboramos projetos planialtimétricos completos para mapear com rigor contornos horizontais, curvas de nível, perfis e variações de altitude da área, gerando base segura para projetos e obras.',
     focusNote: 'Planimetria (medidas e limites) e altimetria (cotas, relevo e desníveis).',
     highlights: [
       'Medição horizontal precisa de perímetros, edificações e elementos existentes',
@@ -171,7 +171,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
   {
     number: '08',
     id: 'obras',
-    title: 'Acompanhamento Topográfico de Obras Civis',
+    title: 'Acompanhamento Topográficos de Obras Civis',
     description:
       'Controle geométrico, locação de eixos, níveis e conferência técnica em todas as etapas de execução de obras civis.',
     detailedText:
@@ -238,7 +238,7 @@ export const DIFFERENTIALS = [
     number: '04',
     title: 'Atuação integrada entre topografia e consultoria',
     description:
-      'Visão técnica que conecta dados topográficos, levantamentos planos e altimétricos, acompanhamento de obras e demandas ambientais.',
+      'Visão técnica que conecta dados topográficos, projetos planialtimétricos, acompanhamento de obras e demandas ambientais.',
   },
 ] as const;
 
@@ -287,13 +287,13 @@ export const TARGET_AUDIENCES = [
 
 export const SERVICE_FORM_OPTIONS = [
   'Topografia',
-  'Trabalho Plano e Altimétrico',
+  'Projetos Planialtimétricos',
   'Consultoria Ambiental',
   'Georreferenciamento de Imóveis Rurais e Urbanos',
   'CAR - Cadastro Ambiental Rural',
   'Demarcação de Divisas',
   'Projetos Topográficos',
-  'Acompanhamento Topográfico de Obras Civis',
+  'Acompanhamento Topográficos de Obras Civis',
   'Volumetria e Cálculo de Corte e Aterro',
   'Demarcação de Loteamentos',
   'Outro / Análise de demanda',
@@ -338,14 +338,14 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     id: 'levantamento-plano-e-altimetrico',
     category: 'Planimetria e Altimetria · Conceitos',
     readTime: '4 min de leitura',
-    title: 'Trabalho plano e altimétrico: como medidas horizontais e desníveis orientam seu projeto',
+    title: 'Projetos planialtimétricos: como medidas horizontais e desníveis orientam seu projeto',
     summary:
       'Entenda como a combinação entre planimetria e altimetria oferece base técnica precisa para obras, terraplenagem, loteamentos e cálculo de volumes.',
     image: cartographyDeskImg,
     imageAlt: 'Plantas topográficas com curvas de nível e instrumentos técnicos sobre mesa de engenharia',
     paragraphs: [
       'Para planejar uma construção, movimentação de terra ou parcelamento de área com segurança, não basta conhecer apenas as dimensões laterais do terreno: também é fundamental mapear as variações de altura e declividade.',
-      'O trabalho plano (planimétrico) registra os limites, divisas, edificações e elementos existentes no plano horizontal, enquanto o trabalho altimétrico determina cotas, curvas de nível e desníveis em todo o terreno.',
+      'O levantamento planimétrico registra os limites, divisas, edificações e elementos existentes no plano horizontal, enquanto a altimetria determina cotas, curvas de nível e desníveis em todo o terreno.',
       'Com esses dados integrados, engenheiros e construtores conseguem calcular volumes de corte e aterro com precisão, projetar drenagem adequada e acompanhar a obra sem surpresas.',
     ],
     keyTakeaways: [
@@ -353,7 +353,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
       'Base indispensável para cálculo de corte e aterro e projetos topográficos',
       'Reduz retrabalho em canteiros de obras civis e demarcação de loteamentos',
     ],
-    relatedService: 'Trabalho Plano e Altimétrico',
+    relatedService: 'Projetos Planialtimétricos',
   },
   {
     id: 'planejamento-agro-e-ambiental',

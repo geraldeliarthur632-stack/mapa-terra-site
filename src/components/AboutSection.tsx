@@ -19,7 +19,7 @@ export function AboutSection() {
 
               <div className="mt-6 space-y-5 text-base leading-[1.75] text-[#3A4542]">
                 <p>
-                  Atuando em Palotina e região, a MAPA TERRA Topografia e Consultoria Ambiental oferece serviços técnicos em topografia, trabalho plano e altimétrico, acompanhamento de obras civis, volumetria, demarcações e consultoria ambiental.
+                  Atuando em Palotina e região, a MAPA TERRA Topografia e Consultoria Ambiental oferece serviços técnicos em topografia, projetos planialtimétricos, acompanhamento topográficos de obras civis, volumetria, demarcações e consultoria ambiental.
                 </p>
                 <p>
                   Nosso trabalho está voltado à obtenção, organização e representação de informações do território, contribuindo para projetos que necessitam de dados técnicos confiáveis e atendimento profissional.

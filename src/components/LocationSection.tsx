@@ -24,7 +24,7 @@ export function LocationSection() {
             Atendimento em Palotina e região
           </h2>
           <p className="mt-4 text-base leading-[1.7] text-[#3A4542]">
-            Com escritório localizado no Centro de Palotina, no Paraná, a MAPA TERRA está posicionada para atender demandas técnicas de topografia, levantamentos planos e altimétricos, acompanhamento de obras civis e consultoria ambiental.
+            Com escritório localizado no Centro de Palotina, no Paraná, a MAPA TERRA está posicionada para atender demandas técnicas de topografia, projetos planialtimétricos, acompanhamento topográficos de obras civis e consultoria ambiental.
           </p>
         </div>
 

@@ -48,11 +48,11 @@ export function Hero({ onOpenSchedule, onOpenServices }: HeroProps) {
           </p>
 
           <h1 className="font-display text-[clamp(2.2rem,4.3vw,3.75rem)] font-bold leading-[1.1] tracking-[-0.025em] text-white text-balance">
-            Topografia e Consultoria Ambiental com precisão e confiança
+            Topografia e Consultoria Ambiental com precisão e profissionalismo
           </h1>
 
           <p className="mt-7 max-w-2xl text-base sm:text-lg leading-[1.7] text-[#E6EFED]">
-            Serviços técnicos em topografia, trabalho plano e altimétrico, acompanhamento de obras civis, volumetria, demarcações e consultoria ambiental para propriedades e projetos.
+            Serviços técnicos em topografia, projetos planialtimétricos, acompanhamento topográficos de obras civis, volumetria, demarcações e consultoria ambiental para propriedades e projetos.
           </p>
 
           <p className="mt-4 max-w-2xl text-sm sm:text-base leading-[1.65] text-[#C8DCD8]">

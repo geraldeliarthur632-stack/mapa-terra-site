@@ -1,0 +1,8 @@
+{
+  "name": "Remix MAPA TERRA | Topografia e Consultoria Ambiental em Palotina",
+  "description": "MAPA TERRA Topografia e Consultoria Ambiental em Palotina-PR. Serviços relacionados a topografia, cartografia, geodésia e consultoria ambiental e agro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

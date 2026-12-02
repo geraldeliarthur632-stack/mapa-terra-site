@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["ProfessionalService", "LocalBusiness"],
+      "@id": "#mapaterra-business",
+      "name": "MAPA TERRA Topografia e Consultoria Ambiental",
+      "alternateName": "MAPA TERRA",
+      "legalName": "Geraldeli & Geraldeli LTDA",
+      "taxID": "27.650.842/0001-45",
+      "foundingDate": "2017-05-04",
+      "description": "MAPA TERRA Topografia e Consultoria Ambiental em Palotina-PR. Serviços relacionados a topografia, cartografia, geodésia e consultoria ambiental e agro.",
+      "telephone": "+55-44-99921-8906",
+      "email": "mapaterra@mapaterra.com.br",
+      "priceRange": "$$",
+      "logo": "/assets/aistudio/logo_89674d97.webp",
+      "image": [
+        "/assets/aistudio/fachada_b7ba4442.jpg",
+        "/assets/aistudio/logo_89674d97.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Duque de Caxias, 843, Sala 01, Centro",
+        "addressLocality": "Palotina",
+        "addressRegion": "PR",
+        "postalCode": "85950-000",
+        "addressCountry": "BR"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Palotina e região, Paraná, Brasil"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Serviços Técnicos MAPA TERRA",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Topografia",
+              "description": "Levantamentos e informações técnicas do terreno, conforme a necessidade de cada projeto."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Cartografia",
+              "description": "Organização, representação e interpretação de informações espaciais e territoriais."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Geodésia",
+              "description": "Serviços técnicos relacionados à determinação e representação precisa de posições sobre o território."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Consultoria Ambiental e Agro",
+              "description": "Suporte técnico relacionado a demandas ambientais e atividades agrícolas e pecuárias."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "#mapaterra-website",
+      "name": "MAPA TERRA | Topografia e Consultoria Ambiental em Palotina",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "#mapaterra-business"
+      }
+    }
+  ]
+}

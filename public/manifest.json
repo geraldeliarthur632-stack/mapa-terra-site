@@ -1,0 +1,18 @@
+{
+  "name": "MAPA TERRA | Topografia e Consultoria Ambiental em Palotina",
+  "short_name": "MAPA TERRA",
+  "description": "MAPA TERRA Topografia e Consultoria Ambiental em Palotina-PR. Serviços relacionados a topografia, cartografia, geodésia e consultoria ambiental e agro.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F9F8",
+  "theme_color": "#114A43",
+  "icons": [
+    {
+      "src": "/assets/aistudio/logo_89674d97.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}

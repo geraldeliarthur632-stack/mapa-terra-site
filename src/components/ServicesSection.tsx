@@ -156,7 +156,7 @@ export function ServicesSection({
             O que a MAPA TERRA faz pelo seu projeto
           </h2>
           <p className="mt-4 text-base leading-[1.7] text-[#4B5753]">
-            Serviços técnicos em topografia, trabalho plano e altimétrico, consultoria ambiental, georreferenciamento, CAR, demarcação de divisas e loteamentos, projetos topográficos, acompanhamento de obras civis e volumetria, com faixas aproximadas de referência inicial.
+            Serviços técnicos em topografia, trabalho plano e altimétrico, consultoria ambiental, georreferenciamento, CAR, demarcação de divisas e loteamentos, projetos topográficos, acompanhamento de obras civis e volumetria.
           </p>
         </div>
 
@@ -193,18 +193,11 @@ export function ServicesSection({
                     <h3 className="font-display text-2xl font-bold text-[#1A2220]">
                       {activeService.number} — {activeService.title}
                     </h3>
-                    <p className="mt-1 text-sm font-mono tabular-nums font-medium text-[#186057]">
-                      Valor aproximado: {activeService.approxPrice}
-                    </p>
                   </div>
                 </div>
 
                 <p className="mt-5 text-base leading-[1.75] text-[#3A4542]">
                   {activeService.detailedText}
-                </p>
-
-                <p className="mt-3 text-xs text-[#535E59]">
-                  {activeService.priceNote}
                 </p>
 
                 <div className="mt-7">
@@ -236,7 +229,7 @@ export function ServicesSection({
           </div>
         )}
 
-        {/* Services Grid with Approximate Reference Value */}
+        {/* Services Grid */}
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-7">
           {SERVICE_AREAS.map((area) => (
             <article
@@ -264,21 +257,6 @@ export function ServicesSection({
                 <p className="mt-2.5 text-sm text-[#535E59] leading-[1.6]">
                   {area.focusNote}
                 </p>
-
-                {/* Approximate Reference Pricing Block */}
-                <div className="mt-6 pt-5 border-t border-[#EEF2F0]">
-                  <div className="flex flex-wrap items-baseline justify-between gap-2">
-                    <span className="text-xs font-mono uppercase tracking-wider text-[#535E59]">
-                      Valor aproximado de referência
-                    </span>
-                    <span className="font-mono text-base font-semibold tabular-nums text-[#114A43]">
-                      {area.approxPrice}
-                    </span>
-                  </div>
-                  <p className="mt-1.5 text-xs leading-[1.5] text-[#535E59]">
-                    {area.priceNote}
-                  </p>
-                </div>
               </div>
 
               <div className="mt-6 pt-5 border-t border-[#EEF2F0] flex flex-wrap items-center justify-between gap-4">
@@ -305,10 +283,6 @@ export function ServicesSection({
             </article>
           ))}
         </div>
-
-        <p className="mt-6 text-xs leading-[1.6] text-[#535E59]">
-          Observação: os valores apresentados são estimativas iniciais apenas para referência. O orçamento definitivo é informado após análise das características da área, localização e documentação necessária.
-        </p>
 
         {/* Supporting Editorial Visual Strip */}
         <div className="mt-12 grid grid-cols-1 md:grid-cols-12 gap-7 items-stretch">

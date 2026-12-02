@@ -59,8 +59,6 @@ export interface ServiceArea {
   description: string;
   detailedText: string;
   focusNote: string;
-  approxPrice: string;
-  priceNote: string;
   highlights: string[];
 }
 
@@ -74,8 +72,6 @@ export const SERVICE_AREAS: ServiceArea[] = [
     detailedText:
       'Realizamos levantamentos voltados à medição e representação fiel das características físicas, limites e desníveis do terreno, oferecendo base segura para planejamento rural, urbano e de engenharia.',
     focusNote: 'Levantamentos de campo e caracterização do relevo e limites.',
-    approxPrice: 'A partir de R$ 1.200',
-    priceNote: 'Referência inicial estimada; varia conforme área, relevo e escopo técnico.',
     highlights: [
       'Levantamento de informações reais de área e relevo',
       'Apoio técnico para projetos e implantação de obras',
@@ -91,8 +87,6 @@ export const SERVICE_AREAS: ServiceArea[] = [
     detailedText:
       'Executamos trabalhos planos (planimetria) e altimétricos (altimetria) para mapear com rigor contornos horizontais, curvas de nível, perfis e variações de altitude da área, gerando base segura para projetos e obras.',
     focusNote: 'Planimetria (medidas e limites) e altimetria (cotas, relevo e desníveis).',
-    approxPrice: 'A partir de R$ 1.300',
-    priceNote: 'Referência inicial estimada conforme extensão da área, relevo e nível de detalhamento.',
     highlights: [
       'Medição horizontal precisa de perímetros, edificações e elementos existentes',
       'Levantamento altimétrico com cotas, curvas de nível e declividades do terreno',
@@ -108,8 +102,6 @@ export const SERVICE_AREAS: ServiceArea[] = [
     detailedText:
       'Unimos o olhar técnico sobre o território às demandas ambientais, orientando proprietários e empresas na organização das informações e no atendimento às exigências ambientais da área.',
     focusNote: 'Apoio técnico para demandas ambientais e conformidade da área.',
-    approxPrice: 'A partir de R$ 1.100',
-    priceNote: 'Referência inicial estimada para análise e orientação técnica conforme o imóvel.',
     highlights: [
       'Suporte em demandas e processos relacionados ao meio ambiente',
       'Orientação técnica para regularidade ambiental de imóveis e empreendimentos',
@@ -125,8 +117,6 @@ export const SERVICE_AREAS: ServiceArea[] = [
     detailedText:
       'Executamos levantamentos georreferenciados conforme as normas técnicas vigentes para regularização fundiária, retificação de área, desmembramentos, unificações e atendimento às exigências cartoriais e do INCRA/SIGEF.',
     focusNote: 'Regularização imobiliária, certificação de limites e base cartorial segura.',
-    approxPrice: 'A partir de R$ 2.500',
-    priceNote: 'Referência inicial estimada; varia conforme área do imóvel, vértices e exigências de certificação.',
     highlights: [
       'Levantamento de precisão para imóveis rurais (SIGEF/INCRA) e urbanos',
       'Elaboração de plantas, memoriais descritivos e peças técnicas para cartório',
@@ -142,8 +132,6 @@ export const SERVICE_AREAS: ServiceArea[] = [
     detailedText:
       'Realizamos o mapeamento detalhado dos perímetros da propriedade, Áreas de Preservação Permanente (APP), Reserva Legal e uso consolidado do solo para inscrição ou retificação no sistema oficial do CAR.',
     focusNote: 'Mapeamento ambiental da propriedade rural e conformidade cadastral.',
-    approxPrice: 'A partir de R$ 950',
-    priceNote: 'Referência inicial estimada conforme dimensão da propriedade e complexidade ambiental.',
     highlights: [
       'Delimitação precisa do perímetro, APP, Reserva Legal e remanescentes',
       'Inscrição, retificação e análise de pendências no CAR',
@@ -159,8 +147,6 @@ export const SERVICE_AREAS: ServiceArea[] = [
     detailedText:
       'Atuamos na locação e conferência técnica de divisas em imóveis rurais e urbanos com base em matrículas, plantas e coordenadas, instalando marcos físicos que garantem segurança entre confrontantes.',
     focusNote: 'Conferência de limites e implantação de marcos de divisa em campo.',
-    approxPrice: 'A partir de R$ 1.100',
-    priceNote: 'Referência inicial estimada conforme extensão das divisas, acesso e número de marcos.',
     highlights: [
       'Conferência de confrontações com base na matrícula e documentação',
       'Locação de vértices e implantação de marcos físicos em campo',
@@ -176,8 +162,6 @@ export const SERVICE_AREAS: ServiceArea[] = [
     detailedText:
       'Elaboramos projetos e peças técnicas topográficas sob medida para construção civil, terraplenagem, parcelamento do solo, infraestrutura rural e aprovação junto a órgãos competentes.',
     focusNote: 'Plantas técnicas, estudos de relevo e projetos para implantação de obras.',
-    approxPrice: 'A partir de R$ 1.500',
-    priceNote: 'Referência inicial estimada conforme escopo do projeto, área abrangida e detalhamento.',
     highlights: [
       'Plantas planialtimétricas, curvas de nível, seções e perfis longitudinais',
       'Base técnica para parcelamento do solo, desmembramentos e empreendimentos',
@@ -193,8 +177,6 @@ export const SERVICE_AREAS: ServiceArea[] = [
     detailedText:
       'Acompanhamos canteiros de obras civis, galpões, edificações e infraestrutura urbana ou rural, garantindo precisão na locação de fundações, pilares, gabaritos, alinhamentos e conferência de cotas durante a execução.',
     focusNote: 'Locação de eixos, nivelamento e conferência contínua no canteiro de obras.',
-    approxPrice: 'A partir de R$ 1.800',
-    priceNote: 'Referência inicial estimada conforme porte da obra, frequência de visitas e escopo técnico.',
     highlights: [
       'Locação de eixos, fundações, pilares e gabaritos de obra',
       'Controle de nivelamento, prumo e alinhamento durante a execução',
@@ -206,16 +188,14 @@ export const SERVICE_AREAS: ServiceArea[] = [
     id: 'volumetria',
     title: 'Volumetria e Cálculo de Corte e Aterro',
     description:
-      'Medição topográfica de volumes de terra, jazidas, estoques e cálculos precisos de corte e aterro para terraplenagem.',
+      'Medição topográfica de volumes de terra e cálculos precisos de corte e aterro para terraplenagem e projetos de piscicultura.',
     detailedText:
-      'Realizamos levantamentos antes, durante e após a movimentação de solo para calcular volumes exatos de escavação, aterro, compensação de massa, bota-fora e controle de estoques de materiais com base técnica confiável.',
+      'Realizamos levantamentos antes, durante e após a movimentação de solo para calcular volumes exatos de escavação, aterro, compensação de massa, bota-fora e implantação de projetos de piscicultura com base técnica confiável.',
     focusNote: 'Quantificação de volumes de terra, terraplenagem e controle de movimentação.',
-    approxPrice: 'A partir de R$ 1.400',
-    priceNote: 'Referência inicial estimada conforme área levantada, complexidade do relevo e número de medições.',
     highlights: [
       'Cálculo preciso de volumes de corte, aterro e compensação em terraplenagem',
       'Medições periódicas para conferência de serviços e medição de empreiteiras',
-      'Cubagem de pilhas, estoques de materiais, reservatórios e escavações',
+      'Cubagem de reservatórios, tanques escavados, açudes e áreas de terraplenagem',
     ],
   },
   {
@@ -227,8 +207,6 @@ export const SERVICE_AREAS: ServiceArea[] = [
     detailedText:
       'Executamos a demarcação completa de loteamentos urbanos e rurais, implantando piquetes e marcos nos vértices de cada lote, esquinas, alinhamentos de ruas e áreas públicas para garantir fidelidade total ao projeto aprovado.',
     focusNote: 'Implantação de quadras, lotes e alinhamentos viários com precisão em campo.',
-    approxPrice: 'A partir de R$ 2.800',
-    priceNote: 'Referência inicial estimada conforme quantidade de lotes, área total e condições do terreno.',
     highlights: [
       'Locação precisa de quadras, lotes individuais, esquinas e alinhamento de vias',
       'Materialização dos vértices em campo com piquetes e marcos de referência',

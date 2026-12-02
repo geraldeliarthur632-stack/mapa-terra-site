@@ -9,14 +9,14 @@ interface HeroProps {
 
 export function Hero({ onOpenSchedule, onOpenServices }: HeroProps) {
   return (
-    <section className="relative overflow-hidden bg-[#0C3530] text-white">
+    <section id="hero-section" className="relative overflow-hidden bg-[#0C3530] text-white">
       {/* Background landscape photography with measured contrast scrim */}
       <div className="absolute inset-0">
         <SurveyImage
           src={ASSETS.heroParana}
-          alt="Equipamento topográfico e estação total instalados em área elevada com vista para propriedades rurais no Paraná"
+          alt="Receptor GNSS instalado em tripé durante levantamento topográfico em propriedade rural"
           eager
-          className="h-full w-full object-cover object-center"
+          className="h-full w-full object-cover object-[center_30%]"
           fallbackLabel="Levantamento topográfico em área rural no Paraná"
         />
         <div
@@ -92,14 +92,24 @@ export function Hero({ onOpenSchedule, onOpenServices }: HeroProps) {
       </div>
 
       {/* Bottom Scroll Guidance Banner */}
-      <div className="relative border-t border-white/15 bg-[#0A2B27]/88 backdrop-blur-[2px]">
+      <div className="relative border-t border-white/20 bg-[#0A2B27]/95 backdrop-blur-[2px]">
         <div className="mx-auto max-w-[1240px] px-5 sm:px-8 lg:px-12 py-4">
-          <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-2 text-xs sm:text-sm text-[#D8E5E2]">
-            <span className="inline-flex items-center gap-2 font-medium text-white">
-              <ChevronDown className="h-4 w-4 text-[#B9CFCB] animate-bounce" aria-hidden="true" />
+          <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-3 text-xs sm:text-sm">
+            <button
+              type="button"
+              onClick={() => {
+                const heroEl = document.getElementById('hero-section');
+                const next = heroEl?.nextElementSibling as HTMLElement | null;
+                next?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              }}
+              className="inline-flex items-center gap-3 px-4 py-2.5 rounded-[4px] bg-white text-[#114A43] font-semibold shadow-sm hover:bg-[#EEF2F0] transition-colors cursor-pointer text-left"
+            >
+              <span className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-[3px] bg-[#114A43] text-white">
+                <ChevronDown className="h-4 w-4 animate-bounce" aria-hidden="true" />
+              </span>
               <span>Role para baixo para ver os serviços realizados e opções de atendimento</span>
-            </span>
-            <span className="font-mono tabular-nums text-[#B9CFCB]">
+            </button>
+            <span className="font-mono tabular-nums text-[#DCEAE7]">
               Telefone / WhatsApp: {COMPANY_INFO.phoneDisplay}
             </span>
           </div>

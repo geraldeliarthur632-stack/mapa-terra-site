@@ -64,8 +64,8 @@ export function AboutSection() {
             <div className="relative flex-1 min-h-[340px] lg:min-h-full overflow-hidden rounded-[4px] border border-[#DCE3DF] bg-[#EEF2F0]">
               <SurveyImage
                 src={ASSETS.fieldGnss}
-                alt="Operação com receptor GNSS de precisão em levantamento de campo em propriedade rural"
-                className="h-full w-full object-cover"
+                alt="Receptor GNSS em tripé durante levantamento topográfico de campo em propriedade rural"
+                className="h-full w-full object-cover object-[center_30%]"
                 fallbackLabel="Levantamento geodésico em campo"
               />
             </div>

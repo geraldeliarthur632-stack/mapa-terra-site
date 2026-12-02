@@ -79,7 +79,7 @@ export default function App() {
 
             {/* 2. Serviços que a empresa faz (animação ao rolar + convite para descer) */}
             <RevealSection
-              scrollHint="Desça para ver os botões de agendamento, WhatsApp e telefone"
+              scrollHint="Role para baixo para ver os botões de agendamento, WhatsApp e telefone"
               className="bg-[#F7F9F8]"
             >
               <ServicesSection
@@ -91,7 +91,7 @@ export default function App() {
             {/* 3. Botões diretos: Agendar, WhatsApp e Telefone */}
             <RevealSection
               variant="dark"
-              scrollHint="Desça para ver artigos, orientações e conteúdos técnicos"
+              scrollHint="Role para baixo para ver artigos, orientações e conteúdos técnicos"
               className="bg-[#114A43]"
             >
               <ActionStrip onOpenSchedule={() => openSchedule()} />
@@ -99,7 +99,7 @@ export default function App() {
 
             {/* 4. Conteúdos, Guias & Blog Técnico */}
             <RevealSection
-              scrollHint="Desça para conhecer a MAPA TERRA e seus diferenciais"
+              scrollHint="Role para baixo para conhecer a MAPA TERRA e seus diferenciais"
               className="bg-[#F7F9F8]"
             >
               <BlogSection
@@ -110,7 +110,7 @@ export default function App() {
 
             {/* 5. Apresentação da empresa */}
             <RevealSection
-              scrollHint="Desça para conferir nossos diferenciais técnicos"
+              scrollHint="Role para baixo para conferir nossos diferenciais técnicos"
               className="bg-white"
             >
               <AboutSection />
@@ -119,7 +119,7 @@ export default function App() {
             {/* 6. Por que escolher a MAPA TERRA */}
             <RevealSection
               variant="dark"
-              scrollHint="Desça para acompanhar como funciona o atendimento"
+              scrollHint="Role para baixo para acompanhar como funciona o atendimento"
               className="bg-[#114A43]"
             >
               <DifferentialsSection />
@@ -127,7 +127,7 @@ export default function App() {
 
             {/* 7. Como funciona e Para quem é */}
             <RevealSection
-              scrollHint="Desça para ver nossa localização em Palotina e região"
+              scrollHint="Role para baixo para ver nossa localização em Palotina e região"
               className="bg-white"
             >
               <ProcessAndAudienceSection onOpenSchedule={() => openSchedule()} />
@@ -135,14 +135,17 @@ export default function App() {
 
             {/* 8. Localização em Palotina e Região */}
             <RevealSection
-              scrollHint="Desça para enviar sua solicitação ou falar com nossa equipe"
+              scrollHint="Role para baixo para enviar sua solicitação ou falar com nossa equipe"
               className="bg-[#F7F9F8]"
             >
               <LocationSection />
             </RevealSection>
 
             {/* 9. Contato final */}
-            <RevealSection className="bg-white">
+            <RevealSection
+              scrollHint="Role para baixo para ver os dados da empresa e links no rodapé"
+              className="bg-white"
+            >
               <ContactSection />
             </RevealSection>
           </>
@@ -150,16 +153,16 @@ export default function App() {
 
         {activePage === 'empresa' && (
           <>
-            <RevealSection scrollHint="Desça para ver nossos diferenciais">
+            <RevealSection scrollHint="Role para baixo para ver nossos diferenciais">
               <AboutSection />
             </RevealSection>
-            <RevealSection variant="dark" scrollHint="Desça para acompanhar o fluxo de atendimento" className="bg-[#114A43]">
+            <RevealSection variant="dark" scrollHint="Role para baixo para acompanhar o fluxo de atendimento" className="bg-[#114A43]">
               <DifferentialsSection />
             </RevealSection>
-            <RevealSection scrollHint="Desça para conferir nossa localização em Palotina">
+            <RevealSection scrollHint="Role para baixo para conferir nossa localização em Palotina">
               <ProcessAndAudienceSection onOpenSchedule={() => openSchedule()} />
             </RevealSection>
-            <RevealSection>
+            <RevealSection scrollHint="Role para baixo para ver os dados da empresa e links no rodapé">
               <LocationSection />
             </RevealSection>
           </>
@@ -167,7 +170,7 @@ export default function App() {
 
         {activePage === 'servicos' && (
           <>
-            <RevealSection scrollHint="Desça para agendar ou falar diretamente com a equipe">
+            <RevealSection scrollHint="Role para baixo para agendar ou falar diretamente com a equipe">
               <ServicesSection
                 expanded
                 focusedServiceId={focusedServiceId}
@@ -175,10 +178,10 @@ export default function App() {
                 onScheduleService={(serviceName) => openSchedule(serviceName)}
               />
             </RevealSection>
-            <RevealSection variant="dark" scrollHint="Desça para entender como funciona o processo" className="bg-[#114A43]">
+            <RevealSection variant="dark" scrollHint="Role para baixo para entender como funciona o processo" className="bg-[#114A43]">
               <ActionStrip onOpenSchedule={() => openSchedule()} />
             </RevealSection>
-            <RevealSection>
+            <RevealSection scrollHint="Role para baixo para ver os dados da empresa e links no rodapé">
               <ProcessAndAudienceSection onOpenSchedule={() => openSchedule()} />
             </RevealSection>
           </>
@@ -186,13 +189,13 @@ export default function App() {
 
         {activePage === 'conteudos' && (
           <>
-            <RevealSection scrollHint="Desça para agendar uma conversa ou falar por WhatsApp">
+            <RevealSection scrollHint="Role para baixo para agendar uma conversa ou falar por WhatsApp">
               <BlogSection
                 showAllHeaderAction={false}
                 onSelectArticle={(article) => setSelectedArticle(article)}
               />
             </RevealSection>
-            <RevealSection variant="dark" className="bg-[#114A43]">
+            <RevealSection variant="dark" scrollHint="Role para baixo para ver os dados da empresa e links no rodapé" className="bg-[#114A43]">
               <ActionStrip onOpenSchedule={() => openSchedule()} />
             </RevealSection>
           </>
@@ -200,10 +203,10 @@ export default function App() {
 
         {activePage === 'contato' && (
           <>
-            <RevealSection scrollHint="Desça para conferir o mapa de atendimento em Palotina">
+            <RevealSection scrollHint="Role para baixo para conferir o mapa de atendimento em Palotina">
               <ContactSection />
             </RevealSection>
-            <RevealSection>
+            <RevealSection scrollHint="Role para baixo para ver os dados da empresa e links no rodapé">
               <LocationSection />
             </RevealSection>
           </>

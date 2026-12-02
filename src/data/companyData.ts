@@ -1,7 +1,8 @@
-import heroParanaImg from '../assets/images/hero_topografia_parana_1796224615061.jpg';
-import fieldGnssImg from '../assets/images/campo_levantamento_terreno_1796224615527.jpg';
 import cartographyDeskImg from '../assets/images/cartografia_plantas_tecnicas_1796224615613.jpg';
 import ruralEnvironmentImg from '../assets/images/consultoria_agro_ambiental_1796224616773.jpg';
+
+const fieldSurveyPhoto =
+  '/assets/aistudio/WhatsApp_Image_2026-12-02_at_18.25.47_10a191da.jpeg';
 
 export type PageId = 'inicio' | 'empresa' | 'servicos' | 'conteudos' | 'contato';
 
@@ -43,7 +44,15 @@ export const NAV_ITEMS: { label: string; page: PageId }[] = [
 
 export interface ServiceArea {
   number: string;
-  id: 'topografia' | 'cartografia' | 'geodesia' | 'consultoria';
+  id:
+    | 'topografia'
+    | 'cartografia'
+    | 'geodesia'
+    | 'consultoria'
+    | 'georreferenciamento'
+    | 'car'
+    | 'demarcacao'
+    | 'projetos';
   title: string;
   description: string;
   detailedText: string;
@@ -108,18 +117,86 @@ export const SERVICE_AREAS: ServiceArea[] = [
   {
     number: '04',
     id: 'consultoria',
-    title: 'Consultoria Ambiental e Agro',
+    title: 'Consultoria Ambiental',
     description:
-      'Suporte técnico relacionado a demandas ambientais e atividades agrícolas e pecuárias, alinhado às exigências de cada propriedade.',
+      'Suporte técnico relacionado a demandas ambientais e regularização, alinhado às exigências de cada propriedade ou empreendimento.',
     detailedText:
-      'Unimos o olhar técnico sobre o território às demandas do meio ambiente e da produção agropecuária, orientando produtores, proprietários e empresas na organização das informações da propriedade.',
-    focusNote: 'Apoio técnico para atividades do campo e demandas ambientais.',
+      'Unimos o olhar técnico sobre o território às demandas ambientais, orientando proprietários e empresas na organização das informações e no atendimento às exigências ambientais da área.',
+    focusNote: 'Apoio técnico para demandas ambientais e conformidade da área.',
     approxPrice: 'A partir de R$ 1.100',
     priceNote: 'Referência inicial estimada para análise e orientação técnica conforme o imóvel.',
     highlights: [
-      'Orientação técnica voltada a atividades agrícolas e pecuárias',
-      'Suporte em demandas relacionadas ao meio ambiente',
-      'Integração entre planejamento territorial e uso do solo',
+      'Suporte em demandas e processos relacionados ao meio ambiente',
+      'Orientação técnica para regularidade ambiental de imóveis e empreendimentos',
+      'Integração entre planejamento territorial e conservação ambiental',
+    ],
+  },
+  {
+    number: '05',
+    id: 'georreferenciamento',
+    title: 'Georreferenciamento de Imóveis Rurais e Urbanos',
+    description:
+      'Medição e certificação georreferenciada de limites e áreas de imóveis rurais e urbanos com precisão posicional.',
+    detailedText:
+      'Executamos levantamentos georreferenciados conforme as normas técnicas vigentes para regularização fundiária, retificação de área, desmembramentos, unificações e atendimento às exigências cartoriais e do INCRA/SIGEF.',
+    focusNote: 'Regularização imobiliária, certificação de limites e base cartorial segura.',
+    approxPrice: 'A partir de R$ 2.500',
+    priceNote: 'Referência inicial estimada; varia conforme área do imóvel, vértices e exigências de certificação.',
+    highlights: [
+      'Levantamento de precisão para imóveis rurais (SIGEF/INCRA) e urbanos',
+      'Elaboração de plantas, memoriais descritivos e peças técnicas para cartório',
+      'Suporte em retificação, desmembramento, unificação e usucapião',
+    ],
+  },
+  {
+    number: '06',
+    id: 'car',
+    title: 'CAR - Cadastro Ambiental Rural',
+    description:
+      'Elaboração, atualização e regularização do Cadastro Ambiental Rural conforme a legislação ambiental vigente.',
+    detailedText:
+      'Realizamos o mapeamento detalhado dos perímetros da propriedade, Áreas de Preservação Permanente (APP), Reserva Legal e uso consolidado do solo para inscrição ou retificação no sistema oficial do CAR.',
+    focusNote: 'Mapeamento ambiental da propriedade rural e conformidade cadastral.',
+    approxPrice: 'A partir de R$ 950',
+    priceNote: 'Referência inicial estimada conforme dimensão da propriedade e complexidade ambiental.',
+    highlights: [
+      'Delimitação precisa do perímetro, APP, Reserva Legal e remanescentes',
+      'Inscrição, retificação e análise de pendências no CAR',
+      'Base técnica integrada para regularidade ambiental e crédito rural',
+    ],
+  },
+  {
+    number: '07',
+    id: 'demarcacao',
+    title: 'Demarcação de Divisas',
+    description:
+      'Identificação, conferência e materialização em campo dos limites e marcos de confrontação entre propriedades.',
+    detailedText:
+      'Atuamos na locação e conferência técnica de divisas em imóveis rurais e urbanos com base em matrículas, plantas e coordenadas, instalando marcos físicos que garantem segurança entre confrontantes.',
+    focusNote: 'Conferência de limites e implantação de marcos de divisa em campo.',
+    approxPrice: 'A partir de R$ 1.100',
+    priceNote: 'Referência inicial estimada conforme extensão das divisas, acesso e número de marcos.',
+    highlights: [
+      'Conferência de confrontações com base na matrícula e documentação',
+      'Locação de vértices e implantação de marcos físicos em campo',
+      'Prevenção de conflitos de limite para cercamentos, obras e negociações',
+    ],
+  },
+  {
+    number: '08',
+    id: 'projetos',
+    title: 'Projetos Topográficos',
+    description:
+      'Desenvolvimento de plantas planialtimétricas, perfis, loteamentos e estudos técnicos para obras e empreendimentos.',
+    detailedText:
+      'Elaboramos projetos e peças técnicas topográficas sob medida para construção civil, terraplenagem, parcelamento do solo, infraestrutura rural e aprovação junto a órgãos competentes.',
+    focusNote: 'Plantas técnicas, estudos de relevo e projetos para implantação de obras.',
+    approxPrice: 'A partir de R$ 1.500',
+    priceNote: 'Referência inicial estimada conforme escopo do projeto, área abrangida e detalhamento.',
+    highlights: [
+      'Plantas planialtimétricas, curvas de nível, seções e perfis longitudinais',
+      'Cálculos de corte e aterro para terraplenagem e implantação',
+      'Base técnica para loteamentos, desmembramentos e projetos de engenharia',
     ],
   },
 ];
@@ -198,7 +275,11 @@ export const SERVICE_FORM_OPTIONS = [
   'Topografia',
   'Cartografia',
   'Geodésia',
-  'Consultoria Ambiental e Agro',
+  'Consultoria Ambiental',
+  'Georreferenciamento de Imóveis Rurais e Urbanos',
+  'CAR - Cadastro Ambiental Rural',
+  'Demarcação de Divisas',
+  'Projetos Topográficos',
   'Outro / Análise de demanda',
 ] as const;
 
@@ -223,8 +304,8 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     title: 'Por que o levantamento topográfico evita imprevistos antes de construir ou investir',
     summary:
       'Conhecer com precisão as medidas, limites e desníveis do terreno permite tomar decisões seguras e planejar cada etapa sem suposições.',
-    image: fieldGnssImg,
-    imageAlt: 'Equipamento GNSS de precisão utilizado em levantamento topográfico de campo',
+    image: fieldSurveyPhoto,
+    imageAlt: 'Receptor GNSS montado em tripé durante levantamento topográfico em área rural com açude',
     paragraphs: [
       'Antes de iniciar uma obra, organizar divisas ou planejar o uso de uma área rural ou urbana, depender apenas de estimativas visuais ou medidas antigas pode gerar retrabalho e divergências no projeto.',
       'O levantamento topográfico reúne dados reais sobre a superfície do terreno, identificando relevo, limites e características existentes. Com essas informações organizadas, proprietários, engenheiros e arquitetos trabalham sobre uma base confiável desde o início.',
@@ -260,7 +341,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   },
   {
     id: 'planejamento-agro-e-ambiental',
-    category: 'Consultoria Ambiental e Agro · Campo',
+    category: 'Consultoria Ambiental · Campo',
     readTime: '3 min de leitura',
     title: 'Informação territorial aplicada ao setor agropecuário e às demandas ambientais',
     summary:
@@ -277,13 +358,13 @@ export const BLOG_ARTICLES: BlogArticle[] = [
       'Atendimento adaptado à realidade de produtores e propriedades da região',
       'Orientação clara sobre documentos e etapas necessárias em cada caso',
     ],
-    relatedService: 'Consultoria Ambiental e Agro',
+    relatedService: 'Consultoria Ambiental',
   },
 ];
 
 export const ASSETS = {
-  heroParana: heroParanaImg,
-  fieldGnss: fieldGnssImg,
+  heroParana: fieldSurveyPhoto,
+  fieldGnss: fieldSurveyPhoto,
   cartographyDesk: cartographyDeskImg,
   ruralEnvironment: ruralEnvironmentImg,
 } as const;

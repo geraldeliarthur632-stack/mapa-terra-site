@@ -52,7 +52,7 @@ export function BlogSection({
                   <SurveyImage
                     src={article.image}
                     alt={article.imageAlt}
-                    className="h-full w-full object-cover transition-transform duration-300 hover:scale-[1.02]"
+                    className="h-full w-full object-cover object-[center_30%] transition-transform duration-300 hover:scale-[1.02]"
                   />
                 </div>
 

@@ -64,6 +64,58 @@ function ServiceIcon({ id }: { id: ServiceArea['id'] }) {
           <path d="M3.5 24.5H24.5" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
         </svg>
       );
+    case 'georreferenciamento':
+      return (
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <path
+            d="M6 9L19 5L23 15L11 23L6 9Z"
+            stroke="currentColor"
+            strokeWidth="1.5"
+            strokeLinejoin="round"
+          />
+          <circle cx="6" cy="9" r="2" fill="currentColor" />
+          <circle cx="19" cy="5" r="2" fill="currentColor" />
+          <circle cx="23" cy="15" r="2" fill="currentColor" />
+          <circle cx="11" cy="23" r="2" fill="currentColor" />
+          <path d="M12.5 12.5L16.5 16.5M16.5 12.5L12.5 16.5" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
+        </svg>
+      );
+    case 'car':
+      return (
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect x="4" y="4.5" width="20" height="19" rx="2" stroke="currentColor" strokeWidth="1.5" />
+          <path
+            d="M8.5 18.5C8.5 13 12 9 19.5 8.5C19.5 15 15.5 18.5 8.5 18.5Z"
+            stroke="currentColor"
+            strokeWidth="1.4"
+            strokeLinejoin="round"
+          />
+          <path d="M8.5 18.5C11.5 15.5 14 13.5 17 11.5" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
+        </svg>
+      );
+    case 'demarcacao':
+      return (
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <path d="M7 7V22M21 6V21" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+          <path d="M7 14.5H21" stroke="currentColor" strokeWidth="1.4" strokeDasharray="3 2.5" strokeLinecap="round" />
+          <path d="M4.5 22H9.5M18.5 21H23.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+          <circle cx="7" cy="6.5" r="2" stroke="currentColor" strokeWidth="1.4" />
+          <circle cx="21" cy="5.5" r="2" stroke="currentColor" strokeWidth="1.4" />
+        </svg>
+      );
+    case 'projetos':
+      return (
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <path
+            d="M4.5 22.5L23.5 5.5V22.5H4.5Z"
+            stroke="currentColor"
+            strokeWidth="1.5"
+            strokeLinejoin="round"
+          />
+          <path d="M12 22.5V16.5H18" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M18.5 22.5V20M15 22.5V20.5M9 22.5V20.5" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
+        </svg>
+      );
   }
 }
 
@@ -94,7 +146,7 @@ export function ServicesSection({
             O que a MAPA TERRA faz pelo seu projeto
           </h2>
           <p className="mt-4 text-base leading-[1.7] text-[#4B5753]">
-            Serviços de cartografia, topografia e geodésia aliados à agronomia e consultoria voltada às atividades agrícolas, pecuárias e demandas ambientais, com faixas aproximadas de referência inicial.
+            Serviços técnicos em topografia, cartografia, geodésia, consultoria ambiental, georreferenciamento de imóveis rurais e urbanos, CAR, demarcação de divisas e projetos topográficos, com faixas aproximadas de referência inicial.
           </p>
         </div>
 
@@ -109,7 +161,7 @@ export function ServicesSection({
                     key={area.id}
                     type="button"
                     onClick={() => onInspectService?.(area.id)}
-                    className={`px-4 py-2 text-xs sm:text-sm font-medium rounded-[3px] transition-colors cursor-pointer whitespace-nowrap ${
+                    className={`px-4 py-2 text-xs sm:text-sm font-medium rounded-[3px] transition-colors cursor-pointer text-left sm:whitespace-nowrap ${
                       isSelected
                         ? 'bg-[#114A43] text-white'
                         : 'text-[#3A4542] hover:text-[#1A2220] hover:bg-white/75'
@@ -174,7 +226,7 @@ export function ServicesSection({
           </div>
         )}
 
-        {/* 4 Core Disciplines Grid with Approximate Reference Value */}
+        {/* Services Grid with Approximate Reference Value */}
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-7">
           {SERVICE_AREAS.map((area) => (
             <article

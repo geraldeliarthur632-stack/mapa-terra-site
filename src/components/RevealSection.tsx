@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { useRef, type ReactNode } from 'react';
 import { ChevronDown } from 'lucide-react';
 import { motion } from 'motion/react';
 
@@ -15,13 +15,33 @@ export function RevealSection({
   variant = 'light',
   className = '',
 }: RevealSectionProps) {
-  const hintColor =
+  const sectionRef = useRef<HTMLDivElement>(null);
+
+  const handleScrollNext = () => {
+    const current = sectionRef.current;
+    if (!current) return;
+    const nextSection = current.nextElementSibling as HTMLElement | null;
+    if (nextSection) {
+      nextSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
+    const footer = document.querySelector('footer');
+    footer?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
+  const buttonClasses =
     variant === 'dark'
-      ? 'text-[#D8E5E2] border-white/15'
-      : 'text-[#4B5753] border-[#DCE3DF]';
+      ? 'bg-white text-[#114A43] border border-[#DCE3DF] hover:bg-[#EEF2F0] shadow-sm'
+      : 'bg-[#114A43] text-white border border-[#0C3530] hover:bg-[#186057] shadow-sm';
+
+  const iconBadgeClasses =
+    variant === 'dark'
+      ? 'bg-[#114A43] text-white'
+      : 'bg-white/15 text-white border border-white/25';
 
   return (
     <motion.div
+      ref={sectionRef}
       initial={{ opacity: 0.9, y: 18 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.12 }}
@@ -31,13 +51,19 @@ export function RevealSection({
       {children}
 
       {scrollHint && (
-        <div className="mx-auto max-w-[1240px] px-5 sm:px-8 lg:px-12 pb-7 pt-3 flex items-center justify-center">
-          <div
-            className={`inline-flex items-center gap-2 border-t pt-3.5 text-xs font-medium tracking-wide ${hintColor}`}
+        <div className="mx-auto max-w-[1240px] px-5 sm:px-8 lg:px-12 pb-8 pt-4 flex items-center justify-center">
+          <button
+            type="button"
+            onClick={handleScrollNext}
+            className={`inline-flex items-center gap-3 px-5 py-3 rounded-[4px] text-xs sm:text-sm font-semibold tracking-wide transition-colors duration-150 cursor-pointer ${buttonClasses}`}
           >
-            <ChevronDown className="h-3.5 w-3.5 animate-bounce" aria-hidden="true" />
+            <span
+              className={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-[3px] ${iconBadgeClasses}`}
+            >
+              <ChevronDown className="h-4 w-4 animate-bounce" aria-hidden="true" />
+            </span>
             <span>{scrollHint}</span>
-          </div>
+          </button>
         </div>
       )}
     </motion.div>
